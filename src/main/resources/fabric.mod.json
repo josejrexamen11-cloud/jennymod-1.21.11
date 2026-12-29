@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "jennymod",
+  "version": "${version}",
+  "name": "Jenny Companion",
+  "description": "A non-explicit companion NPC mod for Minecraft 1.21.11.",
+  "authors": ["josejrexamen11-cloud"],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.jennymod.JennyMod"],
+    "client": ["com.jennymod.client.JennyModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,21 +1,22 @@
 package com.jennymod.client;
 
 import com.jennymod.JennyEntity;
+import net.minecraft.client.render.entity.BipedEntityRenderer;
 import net.minecraft.client.render.entity.EntityRendererFactory;
-import net.minecraft.client.render.entity.MobEntityRenderer;
+import net.minecraft.client.render.entity.model.BipedEntityModel;
 import net.minecraft.client.render.entity.model.EntityModelLayers;
-import net.minecraft.client.render.entity.model.PlayerEntityModel;
+import net.minecraft.client.render.entity.state.BipedEntityRenderState;
 import net.minecraft.util.Identifier;
 
-public final class JennyEntityRenderer extends MobEntityRenderer<JennyEntity, PlayerEntityModel<JennyEntity>> {
+public final class JennyEntityRenderer extends BipedEntityRenderer<JennyEntity, BipedEntityRenderState, BipedEntityModel<BipedEntityRenderState>> {
     private static final Identifier TEXTURE = Identifier.ofVanilla("textures/entity/player/wide/steve.png");
 
     public JennyEntityRenderer(EntityRendererFactory.Context context) {
-        super(context, new PlayerEntityModel<>(context.getPart(EntityModelLayers.PLAYER), false), 0.5F);
+        super(context, new BipedEntityModel<>(context.getPart(EntityModelLayers.PLAYER)), 0.5F);
     }
 
     @Override
-    public Identifier getTexture(JennyEntity entity) {
+    public Identifier getTexture(BipedEntityRenderState state) {
         return TEXTURE;
     }
 }

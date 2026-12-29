@@ -16,6 +16,11 @@ public final class JennyEntityRenderer extends BipedEntityRenderer<JennyEntity, 
     }
 
     @Override
+    public BipedEntityRenderState createRenderState() {
+        return new BipedEntityRenderState();
+    }
+
+    @Override
     public Identifier getTexture(BipedEntityRenderState state) {
         return TEXTURE;
     }

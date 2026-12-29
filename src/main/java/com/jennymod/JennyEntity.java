@@ -32,7 +32,7 @@ public class JennyEntity extends PathAwareEntity {
 
     @Override
     protected ActionResult interactMob(PlayerEntity player, Hand hand) {
-        if (!getWorld().isClient) {
+        if (!getEntityWorld().isClient) {
             player.sendMessage(Text.literal("Jenny: Hello! Companion features are being built."), false);
         }
         return ActionResult.SUCCESS;
